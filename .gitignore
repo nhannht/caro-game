@@ -6,3 +6,9 @@ compile_commands.json
 *.exe
 .raw-assets/
 saves/
+
+# macOS
+.DS_Store
+
+# Ulysses external-folder metadata
+.Ulysses-*.plist
