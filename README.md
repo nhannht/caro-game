@@ -1,15 +1,13 @@
 # Caro Game - OOP1 Final Project
 
-**Group:** 
-Nguyen Huu Thien Nhan (25310023), 
-Bui Thi Minh Hang (25310057), 
-Pham Ngoc Tram (25310043)
+**Group:**
+Nguyen Huu Thien Nhan, Bui Thi Minh Hang, Pham Ngoc Tram
 
-| Name                  | ID       | Roles          |
-| --------------------- | -------- | -------------- |
-| Nguyen Huu Thien Nhan | 25310023 | Core Architect |
-| Bui Thi Minh Hang     | 25310057 | Support        |
-| Pham Ngoc Tram        | 25310043 | Support        |
+| Name                  | Roles          |
+| --------------------- | -------------- |
+| Nguyen Huu Thien Nhan | Core Architect |
+| Bui Thi Minh Hang     | Support        |
+| Pham Ngoc Tram        | Support        |
 
 
 ## Overview
